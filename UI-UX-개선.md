@@ -19,16 +19,10 @@
 
 ## 📸 프로젝트 전체 스크린샷
 
-> *(여기에 주요 페이지별 스크린샷을 배치하세요)*
-
 ### 메인 랜딩 (Home)
-`![Home Screen](/path/to/home.png)`
 
 ### 정보 워크스페이스 (Workspace)
-`![Workspace Screen](/path/to/workspace.png)`
 
 ### 컨텍스트 챗봇 (ChatBot)
-`![ChatBot Screen](/path/to/chatbot.png)`
 
 ### 나의 보관함 (Archive & Mindmap)
-`![Archive Screen](/path/to/archive.png)`
