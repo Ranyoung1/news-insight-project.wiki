@@ -20,9 +20,10 @@
 ## 📸 프로젝트 전체 스크린샷
 
 ### 메인 랜딩 (Home)
+![메인 화면](main_screen.png)
 
 ### 정보 워크스페이스 (Workspace)
+![정보 워크스페이스](workspace_screen.png)
 
 ### 컨텍스트 챗봇 (ChatBot)
-
-### 나의 보관함 (Archive & Mindmap)
+![AI 챗봇](chatbot_screen.png)
