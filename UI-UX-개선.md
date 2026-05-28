@@ -5,8 +5,7 @@
 프로젝트 초기 기획 단계에서는 아래와 같은 화면 레이아웃과 레퍼런스 디자인을 바탕으로 서비스의 골격을 잡았습니다.
 
 <div align="center">
-  <img src="initial_design_1.png" width="45%" alt="초기 디자인 스케치 1"/>
-  <img src="initial_design_2.png" width="45%" alt="초기 디자인 스케치 2"/>
+  <img src="initial_sketch.png" width="60%" alt="초기 기획 아이디어 스케치"/>
 </div>
 <br>
 
