@@ -29,15 +29,3 @@
 ### 3. 컴포넌트 통일성 강화
 *   버튼 호버 효과, 네비게이션 바 활성화 색상, 챗봇 말풍선 배경 등 산발적으로 적용되어 있던 색상들을 모두 CSS Variables(`var(--primary)`, `var(--primary-light)` 등)로 통합 관리하여 일관된 사용자 경험을 제공합니다.
 
-<br>
-
-## 📸 프로젝트 전체 스크린샷
-
-### 메인 랜딩 (Home)
-![메인 화면](main_screen.png)
-
-### 정보 워크스페이스 (Workspace)
-![정보 워크스페이스](workspace_screen.png)
-
-### 컨텍스트 챗봇 (ChatBot)
-![AI 챗봇](chatbot_screen.png)
