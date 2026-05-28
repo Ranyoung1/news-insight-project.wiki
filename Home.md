@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="https://img.shields.io/badge/News%20Insight-Explorer-2d8c7f?style=for-the-badge&logo=googlenews&logoColor=white" alt="Logo"/>
   <h1>📰 News Insight Explorer</h1>
   <p><b>AI 기반 글로벌 뉴스 분석 및 맞춤형 인사이트 탐색 플랫폼</b></p>
 </div>
