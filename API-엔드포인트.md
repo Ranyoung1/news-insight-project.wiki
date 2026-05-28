@@ -17,7 +17,7 @@
 | 파라미터 | 타입 | 설명 |
 |---------|------|------|
 | `query` | string | 키워드 검색 (스페이스 구분 복수 키워드 가능) |
-| `category` | string | 카테고리 필터 (AI, 로봇, 경제, IT, 기타) |
+| `category` | string | 카테고리 필터 (AI, 로봇, 경제, 기타) |
 | `region` | string | `korea` / `global` |
 | `type` | string | `news` / `sns` |
 
