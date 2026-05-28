@@ -2,9 +2,6 @@
   <img src="https://img.shields.io/badge/News%20Insight-Explorer-2d8c7f?style=for-the-badge&logo=googlenews&logoColor=white" alt="Logo"/>
   <h1>📰 News Insight Explorer</h1>
   <p><b>AI 기반 글로벌 뉴스 분석 및 맞춤형 인사이트 탐색 플랫폼</b></p>
-  
-  [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/Ranyoung1/news-insight-project)
-  [![Demo](https://img.shields.io/badge/Demo-Video-FF0000?style=flat-square&logo=youtube)](#-시연-영상)
 </div>
 
 <br>
@@ -62,7 +59,3 @@
 3. [[개발-과정-및-협업]] : 프로젝트 타임라인과 Git 전략
 4. [[UI-UX-개선]] : 디자인 고도화 과정
 <br>
-
-## 🎥 시연 영상
-> *(여기에 YouTube 또는 GIF 시연 영상 링크를 삽입하세요)*
-[![Demo Video](https://img.youtube.com/vi/YOUR_VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
